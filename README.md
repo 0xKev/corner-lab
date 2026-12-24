@@ -4,6 +4,8 @@ Corner practice for Assetto Corsa. Pick a corner, drive it, and the app puts you
 
 ![Corner Lab running in Assetto Corsa](docs/screenshot.png)
 
+https://github.com/user-attachments/assets/a050454b-150f-4d6b-bcf4-08cc5b6a4368
+
 After each run it shows your time and one thing to work on, based on how you drove: sliding tires, locked front brakes, lifting off the gas, or too many steering corrections.
 
 There are five corners: hairpin, medium, fast sweeper, tightening and chicane.
